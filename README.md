@@ -1,4 +1,4 @@
-<!-- Waving-hand animation adapted from MartinHeinz/MartinHeinz wave.gif. -->
+<!-- Waving-hand animation from TheDudeThatCode/TheDudeThatCode Assets/Hi.gif. -->
 # Hi <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/waving-hand-static.png" /><img src="./assets/waving-hand.gif" width="32" alt="Waving hand" /></picture>, I'm Henry.
 
 <picture>
